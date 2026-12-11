@@ -1,2 +1,0 @@
-# Jemy-Mor
-Learning!
